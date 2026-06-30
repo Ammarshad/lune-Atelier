@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lune Atelier — A luxury nail studio in the heart of the city. Hand-painted nail art, sculpted acrylics, and bespoke treatments crafted for the discerning client.">
+  <meta name="keywords" content="luxury nail salon, nail art, gel nails, manicure, pedicure, nail atelier">
+  <meta property="og:title" content="Lune Atelier — Luxury Nail Studio">
+  <meta property="og:description" content="Bespoke nail artistry. Every detail, intentional.">
+  <meta property="og:type" content="website">
+  <title>Lune Atelier — Luxury Nail Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" role="banner">
+    <a href="#" class="nav__logo" aria-label="Lune Atelier home">Lune</a>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span>
+    </button>
+    <nav id="nav-menu" class="nav__menu" role="navigation" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Clients</a>
+      <a href="#contact">Contact</a>
+      <a href="#booking" class="nav__cta">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__media">
+        <div class="hero__canvas" aria-hidden="true">
+          <div class="hero__dot hero__dot--a"></div>
+          <div class="hero__dot hero__dot--b"></div>
+        </div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Est. 2019 · By appointment</p>
+        <h1 class="hero__headline">
+          <em>Nails</em><br>as an art form.
+        </h1>
+        <p class="hero__sub">Hand-painted. Sculpted. Considered.<br>Luxury nail artistry for those who notice the difference.</p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn--primary">Book a Session</a>
+          <a href="#services" class="btn btn--ghost">Our Work</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__image-wrap">
+            <div class="about__image-block">
+              <div class="about__image-fill" style="background:#C8B8A2;" aria-label="Studio interior photo placeholder"></div>
+              <div class="about__badge">
+                <span class="about__badge-num">4.9</span>
+                <span class="about__badge-text">Average rating<br>across 600+ clients</span>
+              </div>
+            </div>
+          </div>
+          <div class="about__text">
+            <p class="section-eyebrow">Our Philosophy</p>
+            <h2 id="about-title" class="section-title">Where craft<br><em>meets intention.</em></h2>
+            <p class="about__body">Lune Atelier began with a single belief: your nails should feel like jewelry, not an afterthought. We work in small batches—limited daily appointments—so every client receives the full attention of our master technicians.</p>
+            <p class="about__body">Every product we use is cruelty-free and sourced from independent artisan brands. Every set is documented, photographed, and archived so your next visit feels like a continuation, not a reset.</p>
+            <ul class="about__pillars" aria-label="Core values">
+              <li>
+                <span class="pillar-mark">—</span>
+                <div><strong>Slow beauty</strong><p>We never rush a set. Your appointment is unhurried by design.</p></div>
+              </li>
+              <li>
+                <span class="pillar-mark">—</span>
+                <div><strong>Clean formulas</strong><p>No harsh chemicals. Every product is 10-free or better.</p></div>
+              </li>
+              <li>
+                <span class="pillar-mark">—</span>
+                <div><strong>Bespoke every time</strong><p>No two sets leave our studio looking identical.</p></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="services__header">
+          <p class="section-eyebrow">What We Offer</p>
+          <h2 id="services-title" class="section-title">Select your<br><em>treatment.</em></h2>
+        </div>
+        <div class="services__grid">
+          <article class="service-card" aria-label="Signature Gel Manicure">
+            <div class="service-card__accent" style="background:#C8B8A2;"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Most popular</span>
+              <h3>Signature Gel Manicure</h3>
+              <p>Long-lasting gel with cuticle care and hand massage. Includes base, colour, and topcoat in a finish of your choice.</p>
+              <div class="service-card__footer">
+                <span class="service-price">From £55</span>
+                <span class="service-duration">60 min</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-card" aria-label="Hand-Painted Nail Art">
+            <div class="service-card__accent" style="background:#A68B6E;"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Signature</span>
+              <h3>Hand-Painted Nail Art</h3>
+              <p>Bespoke designs painted freehand by our lead artist. Florals, abstracts, seasonal motifs—created exclusively for you.</p>
+              <div class="service-card__footer">
+                <span class="service-price">From £90</span>
+                <span class="service-duration">90 min</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-card" aria-label="Sculpted Acrylics">
+            <div class="service-card__accent" style="background:#1D1A18;"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Sculpted</span>
+              <h3>Sculpted Acrylics</h3>
+              <p>Full-structure extensions built to your shape specification. Natural, coffin, almond, or stiletto—perfect architecture every time.</p>
+              <div class="service-card__footer">
+                <span class="service-price">From £110</span>
+                <span class="service-duration">120 min</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-card" aria-label="Ritual Pedicure">
+            <div class="service-card__accent" style="background:#C8B8A2;"></div>
+            <div class="service-card__body">
+              <h3>Ritual Pedicure</h3>
+              <p>A restorative treatment—warm soak, exfoliation, callus work, and massage—finished with the gel colour of your choice.</p>
+              <div class="service-card__footer">
+                <span class="service-price">From £70</span>
+                <span class="service-duration">75 min</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-card" aria-label="Nail Wellness Treatment">
+            <div class="service-card__accent" style="background:#A68B6E;"></div>
+            <div class="service-card__body">
+              <h3>Nail Wellness Treatment</h3>
+              <p>For damaged or recovering nails. Includes strengthening mask, cuticle serum, and a protective overlay. No colour required.</p>
+              <div class="service-card__footer">
+                <span class="service-price">From £45</span>
+                <span class="service-duration">45 min</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-card service-card--dark" aria-label="Bridal Package">
+            <div class="service-card__accent" style="background:#FAF6F1;"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Exclusive</span>
+              <h3>Bridal Package</h3>
+              <p>Includes a trial session, day-of manicure &amp; pedicure, and touch-up kit. Available for parties of up to six.</p>
+              <div class="service-card__footer">
+                <span class="service-price">From £280</span>
+                <span class="service-duration">Half day</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="gallery__header">
+          <p class="section-eyebrow">Recent Work</p>
+          <h2 id="gallery-title" class="section-title"><em>Every set,</em><br>a study.</h2>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="gallery__ig-link" aria-label="Follow Lune Atelier on Instagram">@luneatelier</a>
+        </div>
+      </div>
+      <div class="gallery__grid" role="list" aria-label="Gallery of nail art">
+        <div class="gallery__item gallery__item--tall" role="listitem">
+          <div class="gallery__fill" style="background:#C8B8A2;" aria-label="Nail art photo 1">
+            <div class="gallery__overlay"><span>Almond gel · Blush</span></div>
+          </div>
+        </div>
+        <div class="gallery__item" role="listitem">
+          <div class="gallery__fill" style="background:#A68B6E;" aria-label="Nail art photo 2">
+            <div class="gallery__overlay"><span>Hand-painted florals</span></div>
+          </div>
+        </div>
+        <div class="gallery__item" role="listitem">
+          <div class="gallery__fill" style="background:#1D1A18;" aria-label="Nail art photo 3">
+            <div class="gallery__overlay"><span>Stiletto · Noir chrome</span></div>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--wide" role="listitem">
+          <div class="gallery__fill" style="background:#E8DDD3;" aria-label="Nail art photo 4">
+            <div class="gallery__overlay"><span>Coffin · Oat milk</span></div>
+          </div>
+        </div>
+        <div class="gallery__item" role="listitem">
+          <div class="gallery__fill" style="background:#8C7B6B;" aria-label="Nail art photo 5">
+            <div class="gallery__overlay"><span>Abstract art · Terracotta</span></div>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--tall" role="listitem">
+          <div class="gallery__fill" style="background:#D4C4B0;" aria-label="Nail art photo 6">
+            <div class="gallery__overlay"><span>Bridal · Sheer pink</span></div>
+          </div>
+        </div>
+        <div class="gallery__item" role="listitem">
+          <div class="gallery__fill" style="background:#2A2420;" aria-label="Nail art photo 7">
+            <div class="gallery__overlay"><span>Sculptured · Black</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="testimonials__header">
+          <p class="section-eyebrow">Client Words</p>
+          <h2 id="testimonials-title" class="section-title">Heard from<br><em>our clients.</em></h2>
+        </div>
+        <div class="testimonials__track" role="list">
+          <blockquote class="testi-card" role="listitem">
+            <p>"I've been to nail salons across London and nothing compares. The attention to detail at Lune is extraordinary—my nails looked like sculptures."</p>
+            <footer>
+              <cite>Amélie R.</cite>
+              <span>Hand-Painted Art Client</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-card" role="listitem">
+            <p>"I came in anxious about damaged nails and left feeling genuinely cared for. The wellness treatment was transformative and the team was kind beyond measure."</p>
+            <footer>
+              <cite>Priya S.</cite>
+              <span>Nail Wellness Client</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-card" role="listitem">
+            <p>"Lune did my bridal nails and I still think about how perfect they were. Two weeks post-wedding with no chips—I'll never go anywhere else."</p>
+            <footer>
+              <cite>Charlotte M.</cite>
+              <span>Bridal Package Client</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-card" role="listitem">
+            <p>"The fact that they archive your sets so the next visit is seamless? Genius. Every part of this experience is considered. It feels like a very good secret."</p>
+            <footer>
+              <cite>Zara O.</cite>
+              <span>Regular Gel Client</span>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="testimonials__nav" aria-label="Testimonial navigation">
+          <button class="testi-prev" aria-label="Previous testimonial">←</button>
+          <button class="testi-next" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING CTA -->
+    <section class="booking section" id="booking" aria-labelledby="booking-title">
+      <div class="container">
+        <div class="booking__inner">
+          <div class="booking__text">
+            <p class="section-eyebrow">Reserve Your Time</p>
+            <h2 id="booking-title" class="section-title">Ready when<br><em>you are.</em></h2>
+            <p>We take a limited number of appointments each week. Book in advance to secure your preferred slot.</p>
+          </div>
+          <div class="booking__actions">
+            <a href="#" class="btn btn--primary btn--large" role="button" aria-label="Open online booking">Book Online</a>
+            <a href="tel:+442071234567" class="btn btn--ghost btn--large">Call Us</a>
+            <p class="booking__note">Mon–Sat, 9am–7pm · Sunday by request</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq__grid">
+          <div class="faq__heading">
+            <p class="section-eyebrow">Questions</p>
+            <h2 id="faq-title" class="section-title">Common<br><em>queries.</em></h2>
+          </div>
+          <dl class="faq__list">
+            <div class="faq__item">
+              <dt>
+                <button class="faq__question" aria-expanded="false" aria-controls="faq-1">
+                  Do I need to book in advance?
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd id="faq-1" class="faq__answer" hidden>
+                Yes. We work on an appointment-only basis to guarantee quality time with each client. Same-day slots occasionally open on our booking page.
+              </dd>
+            </div>
+            <div class="faq__item">
+              <dt>
+                <button class="faq__question" aria-expanded="false" aria-controls="faq-2">
+                  What products do you use?
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd id="faq-2" class="faq__answer" hidden>
+                We exclusively use cruelty-free, 10-free or better formulas from independent artisan brands—no harsh chemicals, no cutting corners.
+              </dd>
+            </div>
+            <div class="faq__item">
+              <dt>
+                <button class="faq__question" aria-expanded="false" aria-controls="faq-3">
+                  Can I bring a reference image?
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd id="faq-3" class="faq__answer" hidden>
+                Absolutely. We encourage it. Share references via our booking form or email beforehand so our artists can prepare materials specific to your design.
+              </dd>
+            </div>
+            <div class="faq__item">
+              <dt>
+                <button class="faq__question" aria-expanded="false" aria-controls="faq-4">
+                  What is your cancellation policy?
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd id="faq-4" class="faq__answer" hidden>
+                We require 24 hours' notice for cancellations. Late cancellations or no-shows may incur a 50% session fee.
+              </dd>
+            </div>
+            <div class="faq__item">
+              <dt>
+                <button class="faq__question" aria-expanded="false" aria-controls="faq-5">
+                  Do you offer gift vouchers?
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd id="faq-5" class="faq__answer" hidden>
+                Yes—digital and physical gift cards are available for any amount. Contact us directly to arrange.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__info">
+            <p class="section-eyebrow">Find Us</p>
+            <h2 id="contact-title" class="section-title">Come<br><em>visit.</em></h2>
+            <address>
+              <p>14 Blossom Lane<br>Notting Hill, London<br>W11 2PT</p>
+            </address>
+            <ul class="contact__links" aria-label="Contact methods">
+              <li><a href="tel:+442071234567">+44 207 123 4567</a></li>
+              <li><a href="mailto:hello@luneatelier.co.uk">hello@luneatelier.co.uk</a></li>
+              <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+            </ul>
+            <div class="contact__hours" aria-label="Opening hours">
+              <p><strong>Mon–Sat</strong> 9am – 7pm</p>
+              <p><strong>Sunday</strong> By request only</p>
+            </div>
+          </div>
+          <div class="contact__map" aria-label="Map placeholder">
+            <div class="contact__map-fill">
+              <p>Map embed here</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__logo">Lune</p>
+        <p class="footer__tagline">Bespoke nail artistry · London</p>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#booking">Book</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <p class="footer__copy">© 2025 Lune Atelier. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
